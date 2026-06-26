@@ -1,0 +1,15 @@
+<!-- Student ID: 2024eb02530 -->
+<resources>
+    <string name="app_name">BookCollectionManager</string>
+    <string name="title_book_list">Book List</string>
+    <string name="hint_book_title">Enter Book Title</string>
+    <string name="hint_author_name">Enter Author Name</string>
+    <string name="label_book_title">Book Title</string>
+    <string name="label_author_name">Author Name</string>
+    <string name="btn_save_book">Save Book</string>
+    <string name="btn_view_all_books">View All Books</string>
+    <string name="msg_book_saved">Book saved successfully!</string>
+    <string name="msg_fill_all_fields">Please fill in all fields</string>
+    <string name="label_no_books">No books found. Add some books first!</string>
+    <string name="label_student_id">Student ID: 2024eb02530</string>
+</resources>
